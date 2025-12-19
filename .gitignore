@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+*.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+recipe_database/
+conversation_history*
+
+# Logs
+*.log
+food_advisor.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Chainlit
+.chainlit/
+!.chainlit/config.toml
+
+# Data files (optional - uncomment if you don't want to commit data)
+# data/
+
+# Public assets (keep logo but ignore temp files)
+public/*.tmp
+public/*.bak
